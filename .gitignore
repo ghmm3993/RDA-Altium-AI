@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+*.token
+local_config.json
+
+# Altium generated and temporary files
+History/
+*.PrjPCB.~*
+*.SchDoc.~*
+*.PcbDoc.~*
+*.LOG
